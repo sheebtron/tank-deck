@@ -13,6 +13,8 @@ A fish tank for your dusty unused Stream Deck.
 
 ## Install
 
+In Windows File Explorer, enter `%APPDATA%\Elgato\StreamDeck\Plugins` in the address bar to open the plugins folder. Copy the plugin folder itself there, not just its contents. Keep a backup of any existing copy before replacing it.
+
 1. Quit Stream Deck. Copy `com.aquarium.fishtank.sdPlugin` into `%APPDATA%\Elgato\StreamDeck\Plugins` and restart Stream Deck. Back up any existing folder with the same name first.
 2. Create a dedicated Stream Deck profile. Drag **Aquarium** onto the keys you want in the scene. Each key needs the Aquarium action to display its part of the tank and respond to presses.
 3. For the 5-by-3 layout, place **Clean Tank**, **Fish Store**, **Saved Tanks**, and **Food Toggle** on the bottom row after the first Aquarium key. Keep the three left-column keys as Aquarium actions. The store uses those keys for its Fresh, Salt and Deep Sea sections.
