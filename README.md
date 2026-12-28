@@ -1,6 +1,10 @@
-﻿# Fish Tank for Stream Deck
+# Fish Tank for Stream Deck
 
 A Windows Stream Deck plugin that turns a profile into a small animated aquarium. Fish swim across keys; tapping the glass scares them, feeding drops pellets, and cleaning removes dirt square by square. It includes freshwater, saltwater and deep-sea creatures, animated plecos and glass-cleaning snails, selectable backgrounds, sharks, a dolphin, and four saved tanks.
+
+![Tank Deck aquarium and controls in Stream Deck](docs/tank-preview.png)
+
+A fish tank for your dusty unused Stream Deck.
 
 ## Requirements
 
