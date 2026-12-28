@@ -1,0 +1,46 @@
+{
+  "facing": "left",
+  "layout": "horizontal",
+  "frameDurationsMs": [
+    150,
+    120,
+    120,
+    100,
+    120,
+    130,
+    170,
+    130
+  ],
+  "species": [
+    {
+      "id": "leatherback",
+      "name": "Leatherback",
+      "swim": {
+        "file": "leatherback-swim.png",
+        "width": 88,
+        "height": 50,
+        "frames": 8,
+        "anchor": [
+          44,
+          25
+        ],
+        "loop": true
+      }
+    },
+    {
+      "id": "green_sea_turtle",
+      "name": "Green sea turtle",
+      "swim": {
+        "file": "green_sea_turtle-swim.png",
+        "width": 68,
+        "height": 40,
+        "frames": 8,
+        "anchor": [
+          34,
+          20
+        ],
+        "loop": true
+      }
+    }
+  ]
+}

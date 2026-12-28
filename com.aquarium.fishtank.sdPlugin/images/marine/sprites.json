@@ -1,0 +1,88 @@
+{
+  "frameWidth": 32,
+  "frameHeight": 24,
+  "frameCount": 6,
+  "fps": 8,
+  "layout": "horizontal",
+  "facing": "left",
+  "fish": [
+    {
+      "id": "trochus_snail",
+      "name": "Trochus Snail",
+      "file": "trochus_snail.png",
+      "animation": "crawl"
+    },
+    {
+      "id": "bumblebee_snail",
+      "name": "Bumblebee Snail",
+      "file": "bumblebee_snail.png",
+      "animation": "crawl"
+    },
+    {
+      "id": "turbo_snail",
+      "name": "Turbo Snail",
+      "file": "turbo_snail.png",
+      "animation": "crawl"
+    },
+    {
+      "id": "nassarius_snail",
+      "name": "Nassarius Snail",
+      "file": "nassarius_snail.png",
+      "animation": "crawl"
+    },
+    {
+      "id": "blue_dragon",
+      "name": "Blue Dragon",
+      "file": "blue_dragon.png",
+      "animation": "undulate"
+    },
+    {
+      "id": "sea_bunny",
+      "name": "Sea Bunny",
+      "file": "sea_bunny.png",
+      "animation": "crawl"
+    },
+    {
+      "id": "lettuce_sea_slug",
+      "name": "Lettuce Sea Slug",
+      "file": "lettuce_sea_slug.png",
+      "animation": "undulate"
+    },
+    {
+      "id": "spanish_dancer",
+      "name": "Spanish Dancer",
+      "file": "spanish_dancer.png",
+      "animation": "undulate"
+    },
+    {
+      "id": "dwarf_seahorse",
+      "name": "Dwarf Seahorse",
+      "file": "dwarf_seahorse.png",
+      "animation": "hover"
+    },
+    {
+      "id": "lined_seahorse",
+      "name": "Lined Seahorse",
+      "file": "lined_seahorse.png",
+      "animation": "hover"
+    },
+    {
+      "id": "bargibant_s_pygmy_seahorse",
+      "name": "Bargibant's Pygmy Seahorse",
+      "file": "bargibant_s_pygmy_seahorse.png",
+      "animation": "hover"
+    },
+    {
+      "id": "potbellied_seahorse",
+      "name": "Potbellied Seahorse",
+      "file": "potbellied_seahorse.png",
+      "animation": "hover"
+    },
+    {
+      "id": "pregnant_black_male_seahorse",
+      "name": "Pregnant Black Male Seahorse",
+      "file": "pregnant_black_male_seahorse.png",
+      "animation": "hover"
+    }
+  ]
+}

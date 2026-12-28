@@ -1,0 +1,10 @@
+﻿const assert=require('node:assert/strict');const {onEvent,tanks,keys,stateFor,advanceDirt,update,image}=require('./com.aquarium.fishtank.sdPlugin/plugin.js');
+const now=Date.now();onEvent({event:'didReceiveGlobalSettings',payload:{settings:{devices:{d:{active:0,slots:[[11,7,8,9],[],[],[]],dirt:[{level:.8,updated:now},...Array.from({length:3},()=>({level:0,updated:now}))]}}}}});
+const appear=(id,kind,row,column)=>onEvent({event:'willAppear',device:'d',context:id,action:'x.'+kind,payload:{coordinates:{row,column}}});
+for(let i=0;i<5;i++)appear('w'+i,'water',0,i);appear('clean','clean',1,0);appear('food','food',1,1);
+const t=tanks.get('d'),s=stateFor('d'),d=s.dirt[0];for(let i=0;i<5;i++)image(t,keys.get('w'+i),now);assert(Math.abs(d.cells['0,1']-.8)<.001);
+onEvent({event:'keyDown',context:'clean'});assert.equal(t.mode,'clean');onEvent({event:'keyDown',context:'w0'});assert.equal(d.cells['0,0'],0);assert(d.cells['0,1']>.79);assert.equal(t.pellets.length,0);assert.equal(t.scareUntil,0);
+const start=t.scrubs['0,0'];const svg=Buffer.from(image(t,keys.get('w0'),start+300).split(',')[1],'base64').toString();assert(svg.includes('#efc958'));assert(!Buffer.from(image(t,keys.get('w1'),start+300).split(',')[1],'base64').toString().includes('#efc958'));
+onEvent({event:'keyDown',context:'clean'});assert.equal(t.mode,'tank');onEvent({event:'keyDown',context:'w0'});assert(t.scareUntil>Date.now());
+const pleco=t.fish.find(f=>f.id===11);pleco.move=null;pleco.x=1.5;pleco.y=.5;const before=d.cells['0,1'];update(t,10,Date.now());assert(d.cells['0,1']<before);assert(d.cells['0,2']>.79);
+const old=d.cells['0,2'];advanceDirt(s,d.updated+360000);assert(d.cells['0,2']>old);assert(d.cells['0,0']>0);console.log('Individual scrubbing, toggle, sponge, migration, pleco cleaning and dirt buildup passed.');

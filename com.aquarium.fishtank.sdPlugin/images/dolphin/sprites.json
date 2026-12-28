@@ -1,0 +1,85 @@
+{
+  "id": "bottlenose_dolphin",
+  "frameWidth": 72,
+  "frameHeight": 56,
+  "anchor": [
+    36,
+    34
+  ],
+  "layout": "horizontal",
+  "sequence": [
+    "swim",
+    "turn_to_glass",
+    "bubble or heart_bubble",
+    "turn_away",
+    "swim mirrored"
+  ],
+  "suggestedGlanceIntervalMs": [
+    12000,
+    25000
+  ],
+  "suggestedHeartChance": 0.2,
+  "actions": {
+    "swim": {
+      "file": "dolphin/swim.png",
+      "frames": 4,
+      "frameDurationsMs": [
+        120,
+        120,
+        120,
+        120
+      ],
+      "loop": true
+    },
+    "turn_to_glass": {
+      "file": "dolphin/turn_to_glass.png",
+      "frames": 3,
+      "frameDurationsMs": [
+        100,
+        110,
+        170
+      ],
+      "loop": false
+    },
+    "bubble": {
+      "file": "dolphin/bubble.png",
+      "frames": 8,
+      "frameDurationsMs": [
+        180,
+        100,
+        110,
+        110,
+        110,
+        130,
+        100,
+        160
+      ],
+      "loop": false
+    },
+    "heart_bubble": {
+      "file": "dolphin/heart_bubble.png",
+      "frames": 8,
+      "frameDurationsMs": [
+        180,
+        100,
+        110,
+        110,
+        110,
+        130,
+        100,
+        160
+      ],
+      "loop": false
+    },
+    "turn_away": {
+      "file": "dolphin/turn_away.png",
+      "frames": 3,
+      "frameDurationsMs": [
+        110,
+        100,
+        100
+      ],
+      "loop": false
+    }
+  }
+}

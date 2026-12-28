@@ -1,0 +1,70 @@
+{
+  "frameWidth": 32,
+  "frameHeight": 24,
+  "frameCount": 6,
+  "fps": 8,
+  "layout": "horizontal",
+  "facing": "left",
+  "fish": [
+    {
+      "id": "ocellaris_clownfish",
+      "name": "Ocellaris Clownfish",
+      "file": "ocellaris_clownfish.png"
+    },
+    {
+      "id": "black_ocellaris",
+      "name": "Black Ocellaris",
+      "file": "black_ocellaris.png"
+    },
+    {
+      "id": "blue_tang",
+      "name": "Blue Tang",
+      "file": "blue_tang.png"
+    },
+    {
+      "id": "yellow_tang",
+      "name": "Yellow Tang",
+      "file": "yellow_tang.png"
+    },
+    {
+      "id": "royal_gramma",
+      "name": "Royal Gramma",
+      "file": "royal_gramma.png"
+    },
+    {
+      "id": "firefish_goby",
+      "name": "Firefish Goby",
+      "file": "firefish_goby.png"
+    },
+    {
+      "id": "mandarin_dragonet",
+      "name": "Mandarin Dragonet",
+      "file": "mandarin_dragonet.png"
+    },
+    {
+      "id": "banggai_cardinalfish",
+      "name": "Banggai Cardinalfish",
+      "file": "banggai_cardinalfish.png"
+    },
+    {
+      "id": "sixline_wrasse",
+      "name": "Sixline Wrasse",
+      "file": "sixline_wrasse.png"
+    },
+    {
+      "id": "coral_beauty",
+      "name": "Coral Beauty",
+      "file": "coral_beauty.png"
+    },
+    {
+      "id": "flame_angelfish",
+      "name": "Flame Angelfish",
+      "file": "flame_angelfish.png"
+    },
+    {
+      "id": "foxface_rabbitfish",
+      "name": "Foxface Rabbitfish",
+      "file": "foxface_rabbitfish.png"
+    }
+  ]
+}

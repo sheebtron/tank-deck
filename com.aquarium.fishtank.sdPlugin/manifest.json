@@ -1,0 +1,85 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "Actions": [
+    {
+      "Icon": "images/icon",
+      "Name": "Aquarium",
+      "Tooltip": "Add to each aquarium key. Tap to scare fish or drop food.",
+      "UUID": "com.aquarium.fishtank.water",
+      "States": [
+        {
+          "Image": "images/icon",
+          "TitleAlignment": "bottom"
+        }
+      ]
+    },
+    {
+      "Icon": "images/food",
+      "Name": "Food Toggle",
+      "Tooltip": "Place in the bottom-right key to switch feeding on or off.",
+      "UUID": "com.aquarium.fishtank.food",
+      "States": [
+        {
+          "Image": "images/food",
+          "TitleAlignment": "bottom"
+        }
+      ]
+    },
+    {
+      "Icon": "images/icon",
+      "Name": "Fish Store",
+      "Tooltip": "Choose fish for the current tank.",
+      "UUID": "com.aquarium.fishtank.store",
+      "States": [
+        {
+          "Image": "images/icon",
+          "TitleAlignment": "bottom"
+        }
+      ]
+    },
+    {
+      "Icon": "images/icon",
+      "Name": "Saved Tanks",
+      "Tooltip": "Choose one of four automatically saved tanks.",
+      "UUID": "com.aquarium.fishtank.tanks",
+      "States": [
+        {
+          "Image": "images/icon",
+          "TitleAlignment": "bottom"
+        }
+      ]
+    },
+    {
+      "Icon": "images/icon",
+      "Name": "Clean Tank",
+      "Tooltip": "Clean the current tank and reset its dirt level.",
+      "UUID": "com.aquarium.fishtank.clean",
+      "States": [
+        {
+          "Image": "images/icon",
+          "TitleAlignment": "bottom"
+        }
+      ]
+    }
+  ],
+  "Author": "Aquarium",
+  "CodePath": "plugin.js",
+  "Description": "A lively aquarium across your Stream Deck keys.",
+  "Icon": "images/icon",
+  "Name": "Fish Tank",
+  "Nodejs": {
+    "Version": "24"
+  },
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "7.1"
+  },
+  "UUID": "com.aquarium.fishtank",
+  "Version": "1.2.0.0"
+}

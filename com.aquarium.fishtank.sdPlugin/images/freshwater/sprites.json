@@ -1,0 +1,150 @@
+{
+  "frameWidth": 32,
+  "frameHeight": 24,
+  "frameCount": 6,
+  "fps": 8,
+  "layout": "horizontal",
+  "facing": "left",
+  "fish": [
+    {
+      "id": "neon_tetra",
+      "name": "Neon Tetra",
+      "file": "neon_tetra.png"
+    },
+    {
+      "id": "cardinal_tetra",
+      "name": "Cardinal Tetra",
+      "file": "cardinal_tetra.png"
+    },
+    {
+      "id": "fancy_guppy",
+      "name": "Fancy Guppy",
+      "file": "fancy_guppy.png"
+    },
+    {
+      "id": "mosaic_guppy",
+      "name": "Mosaic Guppy",
+      "file": "mosaic_guppy.png"
+    },
+    {
+      "id": "panda_cory",
+      "name": "Panda Cory",
+      "file": "panda_cory.png"
+    },
+    {
+      "id": "albino_cory",
+      "name": "Albino Cory",
+      "file": "albino_cory.png"
+    },
+    {
+      "id": "pearl_gourami",
+      "name": "Pearl Gourami",
+      "file": "pearl_gourami.png"
+    },
+    {
+      "id": "honey_gourami",
+      "name": "Honey Gourami",
+      "file": "honey_gourami.png"
+    },
+    {
+      "id": "koi_angelfish",
+      "name": "Koi Angelfish",
+      "file": "koi_angelfish.png"
+    },
+    {
+      "id": "marble_angelfish",
+      "name": "Marble Angelfish",
+      "file": "marble_angelfish.png"
+    },
+    {
+      "id": "red_discus",
+      "name": "Red Discus",
+      "file": "red_discus.png"
+    },
+    {
+      "id": "blue_discus",
+      "name": "Blue Discus",
+      "file": "blue_discus.png"
+    },
+    {
+      "id": "red_platy",
+      "name": "Red Platy",
+      "file": "red_platy.png"
+    },
+    {
+      "id": "mickey_mouse_platy",
+      "name": "Mickey Mouse Platy",
+      "file": "mickey_mouse_platy.png"
+    },
+    {
+      "id": "dalmatian_molly",
+      "name": "Dalmatian Molly",
+      "file": "dalmatian_molly.png"
+    },
+    {
+      "id": "black_molly",
+      "name": "Black Molly",
+      "file": "black_molly.png"
+    },
+    {
+      "id": "zebra_danio",
+      "name": "Zebra Danio",
+      "file": "zebra_danio.png"
+    },
+    {
+      "id": "leopard_danio",
+      "name": "Leopard Danio",
+      "file": "leopard_danio.png"
+    },
+    {
+      "id": "oranda_goldfish",
+      "name": "Oranda Goldfish",
+      "file": "oranda_goldfish.png"
+    },
+    {
+      "id": "black_moor",
+      "name": "Black Moor",
+      "file": "black_moor.png"
+    },
+    {
+      "id": "tiger_barb",
+      "name": "Tiger Barb",
+      "file": "tiger_barb.png"
+    },
+    {
+      "id": "green_tiger_barb",
+      "name": "Green Tiger Barb",
+      "file": "green_tiger_barb.png"
+    },
+    {
+      "id": "albino_tiger_barb",
+      "name": "Albino Tiger Barb",
+      "file": "albino_tiger_barb.png"
+    },
+    {
+      "id": "platinum_tiger_barb",
+      "name": "Platinum Tiger Barb",
+      "file": "platinum_tiger_barb.png"
+    },
+    {
+      "id": "cobra_guppy",
+      "name": "Cobra Guppy",
+      "file": "cobra_guppy.png"
+    },
+    {
+      "id": "blue_moscow_guppy",
+      "name": "Blue Moscow Guppy",
+      "file": "blue_moscow_guppy.png"
+    },
+    {
+      "id": "dumbo_ear_guppy",
+      "name": "Dumbo Ear Guppy",
+      "file": "dumbo_ear_guppy.png"
+    },
+    {
+      "id": "red_dragon_guppy",
+      "name": "Red Dragon Guppy",
+      "file": "red_dragon_guppy.png"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "frameWidth": 32,
+  "frameHeight": 24,
+  "frameCount": 6,
+  "fps": 8,
+  "layout": "horizontal",
+  "facing": "left",
+  "fish": [
+    {
+      "id": "pacific_footballfish",
+      "name": "Pacific Footballfish",
+      "file": "pacific_footballfish.png",
+      "animation": "swim"
+    },
+    {
+      "id": "viperfish",
+      "name": "Viperfish",
+      "file": "viperfish.png",
+      "animation": "swim"
+    },
+    {
+      "id": "black_dragonfish",
+      "name": "Black Dragonfish",
+      "file": "black_dragonfish.png",
+      "animation": "swim"
+    },
+    {
+      "id": "lanternfish",
+      "name": "Lanternfish",
+      "file": "lanternfish.png",
+      "animation": "swim"
+    },
+    {
+      "id": "barreleye",
+      "name": "Barreleye",
+      "file": "barreleye.png",
+      "animation": "swim"
+    },
+    {
+      "id": "pelican_eel",
+      "name": "Pelican Eel",
+      "file": "pelican_eel.png",
+      "animation": "swim"
+    },
+    {
+      "id": "stoplight_loosejaw",
+      "name": "Stoplight Loosejaw",
+      "file": "stoplight_loosejaw.png",
+      "animation": "swim"
+    },
+    {
+      "id": "deep_sea_hatchetfish",
+      "name": "Deep Sea Hatchetfish",
+      "file": "deep_sea_hatchetfish.png",
+      "animation": "swim"
+    },
+    {
+      "id": "atolla_jelly",
+      "name": "Atolla Jelly",
+      "file": "atolla_jelly.png",
+      "animation": "pulse"
+    },
+    {
+      "id": "helmet_jelly",
+      "name": "Helmet Jelly",
+      "file": "helmet_jelly.png",
+      "animation": "pulse"
+    },
+    {
+      "id": "comb_jelly",
+      "name": "Comb Jelly",
+      "file": "comb_jelly.png",
+      "animation": "pulse"
+    },
+    {
+      "id": "giant_phantom_jelly",
+      "name": "Giant Phantom Jelly",
+      "file": "giant_phantom_jelly.png",
+      "animation": "pulse"
+    }
+  ]
+}

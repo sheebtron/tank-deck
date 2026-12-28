@@ -1,0 +1,160 @@
+{
+  "facing": "left",
+  "swimFrameMs": 120,
+  "eatFrameMs": [
+    90,
+    85,
+    80,
+    90,
+    115,
+    100,
+    120,
+    140
+  ],
+  "species": [
+    {
+      "id": "great_white",
+      "name": "Great white",
+      "swim": {
+        "file": "great_white-swim.png",
+        "width": 112,
+        "height": 55,
+        "frames": 6,
+        "anchor": [
+          0,
+          27
+        ]
+      },
+      "eat": {
+        "file": "great_white-eat.png",
+        "width": 142,
+        "height": 63,
+        "frames": 8,
+        "anchor": [
+          29,
+          31
+        ],
+        "preyBakedIn": true,
+        "preyConsumedAtFrame": 4
+      }
+    },
+    {
+      "id": "tiger",
+      "name": "Tiger shark",
+      "swim": {
+        "file": "tiger-swim.png",
+        "width": 80,
+        "height": 39,
+        "frames": 6,
+        "anchor": [
+          0,
+          19
+        ]
+      },
+      "eat": {
+        "file": "tiger-eat.png",
+        "width": 110,
+        "height": 47,
+        "frames": 8,
+        "anchor": [
+          29,
+          23
+        ],
+        "preyBakedIn": true,
+        "preyConsumedAtFrame": 4
+      }
+    },
+    {
+      "id": "hammerhead",
+      "name": "Hammerhead",
+      "swim": {
+        "file": "hammerhead-swim.png",
+        "width": 76,
+        "height": 37,
+        "frames": 6,
+        "anchor": [
+          0,
+          18
+        ]
+      },
+      "eat": {
+        "file": "hammerhead-eat.png",
+        "width": 106,
+        "height": 45,
+        "frames": 8,
+        "anchor": [
+          29,
+          22
+        ],
+        "preyBakedIn": true,
+        "preyConsumedAtFrame": 4
+      }
+    },
+    {
+      "id": "mako",
+      "name": "Mako",
+      "swim": {
+        "file": "mako-swim.png",
+        "width": 68,
+        "height": 33,
+        "frames": 6,
+        "anchor": [
+          0,
+          16
+        ]
+      },
+      "eat": {
+        "file": "mako-eat.png",
+        "width": 98,
+        "height": 41,
+        "frames": 8,
+        "anchor": [
+          29,
+          20
+        ],
+        "preyBakedIn": true,
+        "preyConsumedAtFrame": 4
+      }
+    },
+    {
+      "id": "blacktip",
+      "name": "Blacktip reef",
+      "swim": {
+        "file": "blacktip-swim.png",
+        "width": 64,
+        "height": 31,
+        "frames": 6,
+        "anchor": [
+          0,
+          15
+        ]
+      },
+      "eat": {
+        "file": "blacktip-eat.png",
+        "width": 94,
+        "height": 39,
+        "frames": 8,
+        "anchor": [
+          29,
+          19
+        ],
+        "preyBakedIn": true,
+        "preyConsumedAtFrame": 4
+      }
+    },
+    {
+      "id": "nurse",
+      "name": "Nurse shark",
+      "swim": {
+        "file": "nurse-swim.png",
+        "width": 72,
+        "height": 35,
+        "frames": 6,
+        "anchor": [
+          0,
+          17
+        ]
+      }
+    }
+  ]
+}
